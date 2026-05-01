@@ -1,18 +1,6 @@
-import './Button.css'
-
-/**
- * Button component
- * @param {string} label   - Button text
- * @param {'primary'|'secondary'|'outline'} variant
- * @param {'sm'|'md'|'lg'} size
- * @param {function} onClick
- */
-function Button({ label = 'Button', variant = 'primary', size = 'md', onClick }) {
+function Button({ label }) {
   return (
-    <button
-      className={`btn btn-${variant} btn-${size}`}
-      onClick={onClick}
-    >
+    <button style={{ padding: '10px 20px', background: 'blue', color: 'white' }}>
       {label}
     </button>
   )
