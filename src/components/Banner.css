@@ -1,0 +1,56 @@
+/* ── Banner ───────────────────────────────────────────── */
+.banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  padding: 4rem 2.5rem;
+  background: linear-gradient(135deg, #6c63ff 0%, #ff6584 60%, #ffb347 100%);
+  text-align: center;
+  margin: 2rem 0;
+  box-shadow: var(--shadow);
+}
+
+.banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.banner h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+.banner p {
+  margin-top: 0.75rem;
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.88);
+  position: relative;
+}
+
+.banner-cta {
+  display: inline-block;
+  margin-top: 1.75rem;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  background: #fff;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  transition: transform var(--transition), box-shadow var(--transition);
+  position: relative;
+}
+
+.banner-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(0,0,0,0.3);
+}

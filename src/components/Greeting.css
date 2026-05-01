@@ -1,0 +1,31 @@
+/* ── Greeting ─────────────────────────────────────────── */
+.greeting {
+  text-align: center;
+  padding: 4rem 1rem 3rem;
+}
+
+.greeting h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 50%, var(--accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  background-size: 200% 200%;
+  animation: gradientShift 4s ease infinite;
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+}
+
+.greeting p {
+  margin-top: 1rem;
+  color: var(--text-muted);
+  font-size: 1.15rem;
+  font-weight: 400;
+}
+
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
