@@ -13,7 +13,7 @@ function App() {
       <Greeting />
       <Banner />
       <Card />
-      <Button label="Click Me" />
+      <Button label="Buy Now" />
       <Testimonial />
       <Footer />
     </div>

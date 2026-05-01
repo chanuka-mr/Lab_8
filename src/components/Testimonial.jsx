@@ -1,9 +1,11 @@
+import lap from '../assets/images.jpg';
+
 function Testimonial() {
   return (
     <div>
-      <img src="https://via.placeholder.com/50" alt="user" />
-      <p>"This service is amazing!"</p>
-      <h4>- John Doe</h4>
+      <p>"This laptop is amazing!"</p>
+      <img src={lap} alt="customer review" />
+      <h4>- Kasun Perera</h4>
     </div>
   )
 }
